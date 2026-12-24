@@ -1,0 +1,2420 @@
+{
+ "n_runs": 481,
+ "reference_single_ppo": {
+  "minigrid": [
+   0.9649,
+   0.9472,
+   0.9679,
+   0.958
+  ],
+  "minatar": [
+   3.0222,
+   23.9111,
+   47.4333,
+   4.4222
+  ]
+ },
+ "random_policy": {
+  "minigrid": {
+   "DoorKey-5x5": 0.0199,
+   "LavaGapS5": 0.0383,
+   "Unlock": 0.0247,
+   "SimpleCrossingS9N1": 0.0292
+  },
+  "minatar": {
+   "breakout": 0.47,
+   "freeway": 0.11,
+   "space_invaders": 2.93,
+   "asterix": 0.54
+  }
+ },
+ "train_hours_total": 80.6701,
+ "commit_value_wta": {
+  "1": 0.0678,
+  "4": 0.3702,
+  "16": 0.9954,
+  "0": 0.9828
+ },
+ "commit_confidence_wta": {
+  "1": 0.7718,
+  "4": 0.9882,
+  "16": 0.9843,
+  "0": 0.9924
+ },
+ "commit_gate_proportional": {
+  "1": 0.7651,
+  "4": 0.8596,
+  "16": 0.7797,
+  "0": 0.6455
+ },
+ "commit_random_wta": {
+  "1": 0.9876,
+  "4": 0.9928,
+  "16": 0.9828,
+  "0": 0.9928
+ },
+ "overlap_all_score": {
+  "0.0": -0.0302,
+  "0.25": -0.0302,
+  "0.5": -0.0302,
+  "0.75": -0.0267,
+  "1.0": 0.0083
+ },
+ "overlap_winners_score": {
+  "0.0": 0.4606,
+  "0.25": 0.9254,
+  "0.5": 0.9907,
+  "0.75": 0.9967,
+  "1.0": 0.9828
+ },
+ "overlap_all_complementarity": {
+  "0.0": 0.0,
+  "0.25": 0.0,
+  "0.5": 0.0,
+  "0.75": 0.0,
+  "1.0": 0.0
+ },
+ "overlap_winners_complementarity": {
+  "0.0": 0.2355,
+  "0.25": 0.0088,
+  "0.5": 0.001,
+  "0.75": 0.0006,
+  "1.0": 0.0011
+ },
+ "overlap_all_routing_mi": {
+  "0.0": 0.0667,
+  "0.25": 0.1295,
+  "0.5": 0.2154,
+  "0.75": 0.1676,
+  "1.0": 0.2063
+ },
+ "overlap_winners_routing_mi": {
+  "0.0": 0.2026,
+  "0.25": 0.2256,
+  "0.5": 0.139,
+  "0.75": 0.1563,
+  "1.0": 0.1392
+ },
+ "overlap_all_policy_divergence": {
+  "0.0": 0.8064,
+  "0.25": 0.7155,
+  "0.5": 0.6778,
+  "0.75": 0.6478,
+  "1.0": 0.5072
+ },
+ "overlap_winners_policy_divergence": {
+  "0.0": 0.5225,
+  "0.25": 0.3371,
+  "0.5": 0.2473,
+  "0.75": 0.0999,
+  "1.0": 0.2783
+ },
+ "continual_single": {
+  "old_mid": 0.9984,
+  "old_end": 0.9976,
+  "new_end": 0.9973,
+  "forgetting": 0.0008,
+  "forgetting_ci": [
+   0.0008,
+   0.0004,
+   0.0012
+  ],
+  "reuse": 1.0
+ },
+ "continual_single-wide": {
+  "old_mid": 0.791,
+  "old_end": 0.7093,
+  "new_end": 0.8182,
+  "forgetting": 0.0816,
+  "forgetting_ci": [
+   0.0816,
+   -0.0237,
+   0.1897
+  ],
+  "reuse": 1.0
+ },
+ "continual_random-wta-winners-cep": {
+  "old_mid": 0.9478,
+  "old_end": 0.8007,
+  "new_end": 0.9889,
+  "forgetting": 0.1472,
+  "forgetting_ci": [
+   0.1472,
+   0.0193,
+   0.3108
+  ],
+  "reuse": 0.2781
+ },
+ "continual_gate-proportional-winners-cep": {
+  "old_mid": 0.8998,
+  "old_end": 0.7127,
+  "new_end": 0.9874,
+  "forgetting": 0.1871,
+  "forgetting_ci": [
+   0.1871,
+   0.0762,
+   0.3246
+  ],
+  "reuse": 0.75
+ },
+ "continual_confidence-wta-winners-cep": {
+  "old_mid": 0.9952,
+  "old_end": 0.7325,
+  "new_end": 0.9851,
+  "forgetting": 0.2627,
+  "forgetting_ci": [
+   0.2627,
+   0.0924,
+   0.4331
+  ],
+  "reuse": 0.475
+ },
+ "continual_gate-proportional-all-cep": {
+  "old_mid": 0.2703,
+  "old_end": -0.0316,
+  "new_end": -0.0253,
+  "forgetting": 0.3019,
+  "forgetting_ci": [
+   0.3019,
+   0.0315,
+   0.6908
+  ],
+  "reuse": 1.0
+ },
+ "continual_value-wta-winners-cep": {
+  "old_mid": 0.9967,
+  "old_end": 0.6932,
+  "new_end": 0.9841,
+  "forgetting": 0.3036,
+  "forgetting_ci": [
+   0.3036,
+   0.0767,
+   0.5402
+  ],
+  "reuse": 0.6531
+ },
+ "continual_value-wta-importance-cep": {
+  "old_mid": 0.9916,
+  "old_end": 0.6382,
+  "new_end": 0.7985,
+  "forgetting": 0.3534,
+  "forgetting_ci": [
+   0.3534,
+   0.0863,
+   0.6074
+  ],
+  "reuse": 0.2531
+ },
+ "continual_gate-proportional-responsibility-cep": {
+  "old_mid": 0.89,
+  "old_end": 0.4772,
+  "new_end": 0.9787,
+  "forgetting": 0.4128,
+  "forgetting_ci": [
+   0.4128,
+   0.1241,
+   0.7466
+  ],
+  "reuse": 0.925
+ },
+ "continual_value-wta-all-cep": {
+  "old_mid": 0.9012,
+  "old_end": -0.0316,
+  "new_end": -0.0288,
+  "forgetting": 0.9328,
+  "forgetting_ci": [
+   0.9328,
+   0.747,
+   1.0265
+  ],
+  "reuse": 0.2031
+ },
+ "e1_minigrid_raw_step_value_wta_acc": 0.2084,
+ "e1_minigrid_raw_step_value_wta_eff": -4.4793,
+ "e1_minigrid_raw_step_value_proportional_acc": 0.2769,
+ "e1_minigrid_raw_step_value_proportional_eff": -0.0717,
+ "e1_minigrid_raw_step_value_topk_acc": 0.2211,
+ "e1_minigrid_raw_step_value_topk_eff": -1.3682,
+ "e1_minigrid_raw_step_confidence_wta_acc": 0.1837,
+ "e1_minigrid_raw_step_confidence_wta_eff": -5.2354,
+ "e1_minigrid_raw_step_confidence_proportional_acc": 0.316,
+ "e1_minigrid_raw_step_confidence_proportional_eff": -0.3115,
+ "e1_minigrid_raw_step_confidence_topk_acc": 0.2215,
+ "e1_minigrid_raw_step_confidence_topk_eff": -1.9127,
+ "e1_minigrid_raw_step_random_wta_acc": 0.311,
+ "e1_minigrid_raw_step_random_wta_eff": -0.0023,
+ "e1_minigrid_raw_step_random_proportional_acc": 0.3178,
+ "e1_minigrid_raw_step_random_proportional_eff": 0.203,
+ "e1_minigrid_raw_step_random_topk_acc": 0.3066,
+ "e1_minigrid_raw_step_random_topk_eff": 0.0488,
+ "e1_minigrid_raw_episode_value_wta_acc": 0.3125,
+ "e1_minigrid_raw_episode_value_wta_eff": 0.0707,
+ "e1_minigrid_raw_episode_value_proportional_acc": 0.4203,
+ "e1_minigrid_raw_episode_value_proportional_eff": 0.2326,
+ "e1_minigrid_raw_episode_value_topk_acc": 0.4203,
+ "e1_minigrid_raw_episode_value_topk_eff": 0.2239,
+ "e1_minigrid_raw_episode_confidence_wta_acc": 0.4359,
+ "e1_minigrid_raw_episode_confidence_wta_eff": 0.0961,
+ "e1_minigrid_raw_episode_confidence_proportional_acc": 0.45,
+ "e1_minigrid_raw_episode_confidence_proportional_eff": 0.215,
+ "e1_minigrid_raw_episode_confidence_topk_acc": 0.4578,
+ "e1_minigrid_raw_episode_confidence_topk_eff": 0.206,
+ "e1_minigrid_raw_episode_random_wta_acc": 0.325,
+ "e1_minigrid_raw_episode_random_wta_eff": 0.0679,
+ "e1_minigrid_raw_episode_random_proportional_acc": 0.3594,
+ "e1_minigrid_raw_episode_random_proportional_eff": 0.1086,
+ "e1_minigrid_raw_episode_random_topk_acc": 0.3578,
+ "e1_minigrid_raw_episode_random_topk_eff": 0.1176,
+ "e1_minigrid_calibrated_episode_value_wta_acc": 0.5391,
+ "e1_minigrid_calibrated_episode_value_wta_eff": 0.4593,
+ "e1_minigrid_calibrated_episode_value_proportional_acc": 0.4875,
+ "e1_minigrid_calibrated_episode_value_proportional_eff": 0.3644,
+ "e1_minigrid_calibrated_episode_value_topk_acc": 0.5437,
+ "e1_minigrid_calibrated_episode_value_topk_eff": 0.4665,
+ "e1_minatar_raw_step_value_wta_acc": 0.4304,
+ "e1_minatar_raw_step_value_wta_eff": 0.6415,
+ "e1_minatar_raw_step_value_proportional_acc": 0.4159,
+ "e1_minatar_raw_step_value_proportional_eff": 0.5204,
+ "e1_minatar_raw_step_value_topk_acc": 0.498,
+ "e1_minatar_raw_step_value_topk_eff": 0.6352,
+ "e1_minatar_raw_step_confidence_wta_acc": 0.3653,
+ "e1_minatar_raw_step_confidence_wta_eff": 0.0443,
+ "e1_minatar_raw_step_confidence_proportional_acc": 0.3823,
+ "e1_minatar_raw_step_confidence_proportional_eff": 0.0931,
+ "e1_minatar_raw_step_confidence_topk_acc": 0.4024,
+ "e1_minatar_raw_step_confidence_topk_eff": 0.0938,
+ "e1_minatar_raw_step_random_wta_acc": 0.2523,
+ "e1_minatar_raw_step_random_wta_eff": -0.0138,
+ "e1_minatar_raw_step_random_proportional_acc": 0.2476,
+ "e1_minatar_raw_step_random_proportional_eff": -0.0112,
+ "e1_minatar_raw_step_random_topk_acc": 0.2492,
+ "e1_minatar_raw_step_random_topk_eff": -0.0126,
+ "e1_minatar_raw_episode_value_wta_acc": 0.349,
+ "e1_minatar_raw_episode_value_wta_eff": 0.4338,
+ "e1_minatar_raw_episode_value_proportional_acc": 0.4323,
+ "e1_minatar_raw_episode_value_proportional_eff": 0.5511,
+ "e1_minatar_raw_episode_value_topk_acc": 0.4167,
+ "e1_minatar_raw_episode_value_topk_eff": 0.5946,
+ "e1_minatar_raw_episode_confidence_wta_acc": 0.4609,
+ "e1_minatar_raw_episode_confidence_wta_eff": 0.3359,
+ "e1_minatar_raw_episode_confidence_proportional_acc": 0.4271,
+ "e1_minatar_raw_episode_confidence_proportional_eff": 0.2867,
+ "e1_minatar_raw_episode_confidence_topk_acc": 0.4974,
+ "e1_minatar_raw_episode_confidence_topk_eff": 0.4247,
+ "e1_minatar_raw_episode_random_wta_acc": 0.2734,
+ "e1_minatar_raw_episode_random_wta_eff": 0.1733,
+ "e1_minatar_raw_episode_random_proportional_acc": 0.2734,
+ "e1_minatar_raw_episode_random_proportional_eff": 0.1466,
+ "e1_minatar_raw_episode_random_topk_acc": 0.2839,
+ "e1_minatar_raw_episode_random_topk_eff": 0.1326,
+ "e1_minatar_calibrated_episode_value_wta_acc": 0.4297,
+ "e1_minatar_calibrated_episode_value_wta_eff": 0.636,
+ "e1_minatar_calibrated_episode_value_proportional_acc": 0.487,
+ "e1_minatar_calibrated_episode_value_proportional_eff": 0.6949,
+ "e1_minatar_calibrated_episode_value_topk_acc": 0.4948,
+ "e1_minatar_calibrated_episode_value_topk_eff": 0.7624,
+ "e1_minigrid_oracle": 0.8929,
+ "e1_minigrid_random_routing": 0.4267,
+ "e1_minigrid_calibrated_episode_value_proportional_score": 0.5973,
+ "e1_minigrid_calibrated_episode_value_topk_score": 0.6443,
+ "e1_minigrid_calibrated_episode_value_wta_score": 0.6408,
+ "e1_minigrid_calibrated_step_value_proportional_score": 0.8112,
+ "e1_minigrid_calibrated_step_value_topk_score": 0.7975,
+ "e1_minigrid_calibrated_step_value_wta_score": 0.6439,
+ "e1_minigrid_raw_episode_confidence_proportional_score": 0.5267,
+ "e1_minigrid_raw_episode_confidence_topk_score": 0.524,
+ "e1_minigrid_raw_episode_confidence_wta_score": 0.4706,
+ "e1_minigrid_raw_episode_random_proportional_score": 0.4793,
+ "e1_minigrid_raw_episode_random_topk_score": 0.4829,
+ "e1_minigrid_raw_episode_random_wta_score": 0.4566,
+ "e1_minigrid_raw_episode_value_proportional_score": 0.5322,
+ "e1_minigrid_raw_episode_value_topk_score": 0.5264,
+ "e1_minigrid_raw_episode_value_wta_score": 0.4606,
+ "e1_minigrid_raw_step_confidence_proportional_score": 0.7454,
+ "e1_minigrid_raw_step_confidence_topk_score": 0.6074,
+ "e1_minigrid_raw_step_confidence_wta_score": 0.2886,
+ "e1_minigrid_raw_step_random_proportional_score": 0.7887,
+ "e1_minigrid_raw_step_random_topk_score": 0.7736,
+ "e1_minigrid_raw_step_random_wta_score": 0.7645,
+ "e1_minigrid_raw_step_value_proportional_score": 0.7654,
+ "e1_minigrid_raw_step_value_topk_score": 0.6408,
+ "e1_minigrid_raw_step_value_wta_score": 0.3173,
+ "e1_minatar_oracle": 0.6249,
+ "e1_minatar_random_routing": 0.1092,
+ "e1_minatar_calibrated_episode_value_proportional_score": 0.3316,
+ "e1_minatar_calibrated_episode_value_topk_score": 0.3663,
+ "e1_minatar_calibrated_episode_value_wta_score": 0.3072,
+ "e1_minatar_calibrated_step_value_proportional_score": 0.2517,
+ "e1_minatar_calibrated_step_value_topk_score": 0.3424,
+ "e1_minatar_calibrated_step_value_wta_score": 0.4031,
+ "e1_minatar_raw_episode_confidence_proportional_score": 0.2441,
+ "e1_minatar_raw_episode_confidence_topk_score": 0.3216,
+ "e1_minatar_raw_episode_confidence_wta_score": 0.2836,
+ "e1_minatar_raw_episode_random_proportional_score": 0.1658,
+ "e1_minatar_raw_episode_random_topk_score": 0.1896,
+ "e1_minatar_raw_episode_random_wta_score": 0.1711,
+ "e1_minatar_raw_episode_value_proportional_score": 0.2642,
+ "e1_minatar_raw_episode_value_topk_score": 0.2864,
+ "e1_minatar_raw_episode_value_wta_score": 0.2326,
+ "e1_minatar_raw_step_confidence_proportional_score": 0.1096,
+ "e1_minatar_raw_step_confidence_topk_score": 0.1153,
+ "e1_minatar_raw_step_confidence_wta_score": 0.0885,
+ "e1_minatar_raw_step_random_proportional_score": 0.0528,
+ "e1_minatar_raw_step_random_topk_score": 0.0607,
+ "e1_minatar_raw_step_random_wta_score": 0.0533,
+ "e1_minatar_raw_step_value_proportional_score": 0.2504,
+ "e1_minatar_raw_step_value_topk_score": 0.2855,
+ "e1_minatar_raw_step_value_wta_score": 0.2919,
+ "e2_minigrid_value_wta_all": {
+  "score": [
+   0.0083,
+   -0.0302,
+   0.0469
+  ],
+  "routing_mi": 0.2063,
+  "div": 0.5072,
+  "comp": 0.0,
+  "eff": 3.2016,
+  "entropy": 0.0855
+ },
+ "e2_minigrid_value_wta_importance": {
+  "score": [
+   0.9896,
+   0.9748,
+   0.9981
+  ],
+  "routing_mi": 0.1335,
+  "div": 0.0568,
+  "comp": 0.001,
+  "eff": 3.6485,
+  "entropy": 0.0542
+ },
+ "e2_minigrid_value_wta_winners": {
+  "score": [
+   0.9828,
+   0.9647,
+   0.9947
+  ],
+  "routing_mi": 0.1392,
+  "div": 0.2783,
+  "comp": 0.0011,
+  "eff": 2.2328,
+  "entropy": 0.0626
+ },
+ "e2_minigrid_value_proportional_all": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0757,
+  "div": 0.6472,
+  "comp": 0.0,
+  "eff": 3.6612,
+  "entropy": 0.0296
+ },
+ "e2_minigrid_value_proportional_importance": {
+  "score": [
+   0.9938,
+   0.9838,
+   0.9993
+  ],
+  "routing_mi": 0.0757,
+  "div": 0.0445,
+  "comp": 0.0012,
+  "eff": 3.863,
+  "entropy": 0.0465
+ },
+ "e2_minigrid_value_proportional_winners": {
+  "score": [
+   0.9838,
+   0.9686,
+   0.9986
+  ],
+  "routing_mi": 0.0338,
+  "div": 0.2273,
+  "comp": 0.0009,
+  "eff": 3.6753,
+  "entropy": 0.0971
+ },
+ "e2_minigrid_value_proportional_responsibility": {
+  "score": [
+   0.9942,
+   0.9859,
+   0.9998
+  ],
+  "routing_mi": 0.0678,
+  "div": 0.0041,
+  "comp": 0.0008,
+  "eff": 3.4401,
+  "entropy": 0.0237
+ },
+ "e2_minigrid_value_topk_all": {
+  "score": [
+   -0.0109,
+   -0.0302,
+   0.0276
+  ],
+  "routing_mi": 0.1105,
+  "div": 0.5388,
+  "comp": 0.0017,
+  "eff": 3.3873,
+  "entropy": 0.0259
+ },
+ "e2_minigrid_value_topk_importance": {
+  "score": [
+   0.9885,
+   0.9806,
+   0.9954
+  ],
+  "routing_mi": 0.0949,
+  "div": 0.0854,
+  "comp": 0.0018,
+  "eff": 3.3904,
+  "entropy": 0.0731
+ },
+ "e2_minigrid_value_topk_winners": {
+  "score": [
+   -0.004,
+   -0.0302,
+   0.0276
+  ],
+  "routing_mi": 0.1447,
+  "div": 0.6445,
+  "comp": 0.0017,
+  "eff": 3.2102,
+  "entropy": 0.0421
+ },
+ "e2_minigrid_value_topk_responsibility": {
+  "score": [
+   0.9996,
+   0.9993,
+   0.9998
+  ],
+  "routing_mi": 0.0913,
+  "div": 0.0126,
+  "comp": 0.0008,
+  "eff": 3.417,
+  "entropy": 0.0283
+ },
+ "e2_minigrid_confidence_wta_all": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0369,
+  "div": 0.7471,
+  "comp": 0.0,
+  "eff": 1.2169,
+  "entropy": 0.0029
+ },
+ "e2_minigrid_confidence_wta_importance": {
+  "score": [
+   0.7789,
+   0.3738,
+   0.9876
+  ],
+  "routing_mi": 0.181,
+  "div": 0.286,
+  "comp": 0.0009,
+  "eff": 3.1528,
+  "entropy": 0.071
+ },
+ "e2_minigrid_confidence_wta_winners": {
+  "score": [
+   0.9924,
+   0.9878,
+   0.9972
+  ],
+  "routing_mi": 0.061,
+  "div": 0.3224,
+  "comp": 0.0002,
+  "eff": 1.6607,
+  "entropy": 0.1514
+ },
+ "e2_minigrid_confidence_proportional_all": {
+  "score": [
+   -0.0197,
+   -0.0302,
+   0.0013
+  ],
+  "routing_mi": 0.0297,
+  "div": 0.7709,
+  "comp": 0.0,
+  "eff": 3.9849,
+  "entropy": null
+ },
+ "e2_minigrid_confidence_proportional_importance": {
+  "score": [
+   0.8762,
+   0.6486,
+   0.9964
+  ],
+  "routing_mi": 0.0435,
+  "div": 0.1795,
+  "comp": 0.0091,
+  "eff": 3.9386,
+  "entropy": 0.0507
+ },
+ "e2_minigrid_confidence_proportional_winners": {
+  "score": [
+   0.9583,
+   0.9286,
+   0.987
+  ],
+  "routing_mi": 0.0346,
+  "div": 0.2465,
+  "comp": 0.0009,
+  "eff": 3.5161,
+  "entropy": 0.1478
+ },
+ "e2_minigrid_confidence_proportional_responsibility": {
+  "score": [
+   0.9964,
+   0.9912,
+   1.0002
+  ],
+  "routing_mi": 0.038,
+  "div": 0.0172,
+  "comp": 0.0008,
+  "eff": 3.9488,
+  "entropy": 0.0407
+ },
+ "e2_minigrid_confidence_topk_all": {
+  "score": [
+   -0.0179,
+   -0.0302,
+   0.0066
+  ],
+  "routing_mi": 0.0382,
+  "div": 0.8347,
+  "comp": 0.0016,
+  "eff": 2.5621,
+  "entropy": 0.0075
+ },
+ "e2_minigrid_confidence_topk_importance": {
+  "score": [
+   0.9948,
+   0.9874,
+   0.9991
+  ],
+  "routing_mi": 0.0736,
+  "div": 0.0749,
+  "comp": 0.0011,
+  "eff": 3.4867,
+  "entropy": 0.0457
+ },
+ "e2_minigrid_confidence_topk_winners": {
+  "score": [
+   -0.0111,
+   -0.0302,
+   0.027
+  ],
+  "routing_mi": 0.1766,
+  "div": 0.7838,
+  "comp": 0.0,
+  "eff": 3.5235,
+  "entropy": 0.0502
+ },
+ "e2_minigrid_confidence_topk_responsibility": {
+  "score": [
+   0.9946,
+   0.9889,
+   0.9999
+  ],
+  "routing_mi": 0.0829,
+  "div": 0.0154,
+  "comp": 0.0011,
+  "eff": 3.2296,
+  "entropy": 0.029
+ },
+ "e2_minigrid_random_wta_all": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0397,
+  "div": 0.7378,
+  "comp": 0.0,
+  "eff": 3.9607,
+  "entropy": 0.0037
+ },
+ "e2_minigrid_random_wta_importance": {
+  "score": [
+   0.9837,
+   0.9642,
+   0.9975
+  ],
+  "routing_mi": 0.0271,
+  "div": 0.0988,
+  "comp": 0.0016,
+  "eff": 3.9455,
+  "entropy": 0.0726
+ },
+ "e2_minigrid_random_wta_winners": {
+  "score": [
+   0.9928,
+   0.9892,
+   0.9964
+  ],
+  "routing_mi": 0.0241,
+  "div": 0.0263,
+  "comp": 0.0007,
+  "eff": 3.9384,
+  "entropy": 0.036
+ },
+ "e2_minigrid_random_proportional_all": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0165,
+  "div": 0.7627,
+  "comp": 0.0,
+  "eff": 3.8735,
+  "entropy": 0.0021
+ },
+ "e2_minigrid_random_proportional_importance": {
+  "score": [
+   0.9945,
+   0.9888,
+   0.9991
+  ],
+  "routing_mi": 0.0176,
+  "div": 0.0611,
+  "comp": 0.0016,
+  "eff": 3.9609,
+  "entropy": 0.0539
+ },
+ "e2_minigrid_random_proportional_winners": {
+  "score": [
+   0.9983,
+   0.9973,
+   0.9992
+  ],
+  "routing_mi": 0.0353,
+  "div": 0.0215,
+  "comp": 0.0008,
+  "eff": 3.9429,
+  "entropy": 0.0318
+ },
+ "e2_minigrid_random_topk_all": {
+  "score": [
+   -0.0179,
+   -0.0302,
+   0.0066
+  ],
+  "routing_mi": 0.0192,
+  "div": 0.8585,
+  "comp": 0.0,
+  "eff": 3.963,
+  "entropy": 0.001
+ },
+ "e2_minigrid_random_topk_importance": {
+  "score": [
+   0.9989,
+   0.9985,
+   0.9993
+  ],
+  "routing_mi": 0.0216,
+  "div": 0.0286,
+  "comp": 0.0007,
+  "eff": 3.9828,
+  "entropy": 0.0331
+ },
+ "e2_minigrid_random_topk_winners": {
+  "score": [
+   -0.0243,
+   -0.0302,
+   -0.0126
+  ],
+  "routing_mi": 0.0193,
+  "div": 0.7495,
+  "comp": 0.0,
+  "eff": 3.9639,
+  "entropy": 0.0439
+ },
+ "e2_minigrid_gate_proportional_all": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0,
+  "div": 0.8554,
+  "comp": 0.0,
+  "eff": 1.0,
+  "entropy": 0.0016
+ },
+ "e2_minigrid_gate_proportional_importance": {
+  "score": [
+   0.9859,
+   0.9794,
+   0.9925
+  ],
+  "routing_mi": 0.0,
+  "div": 0.1499,
+  "comp": 0.0041,
+  "eff": 1.0,
+  "entropy": 0.0694
+ },
+ "e2_minigrid_gate_proportional_winners": {
+  "score": [
+   0.6455,
+   0.289,
+   0.9731
+  ],
+  "routing_mi": 0.1129,
+  "div": 0.5047,
+  "comp": 0.024,
+  "eff": 1.9801,
+  "entropy": 0.4887
+ },
+ "e2_minigrid_gate_proportional_responsibility": {
+  "score": [
+   0.9886,
+   0.985,
+   0.9933
+  ],
+  "routing_mi": 0.0881,
+  "div": 0.0758,
+  "comp": 0.002,
+  "eff": 1.2093,
+  "entropy": 0.0628
+ },
+ "e2_minigrid_gate_topk_all": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0634,
+  "div": 0.6904,
+  "comp": 0.0,
+  "eff": 1.1993,
+  "entropy": 0.0001
+ },
+ "e2_minigrid_gate_topk_importance": {
+  "score": [
+   0.7858,
+   0.3772,
+   0.9932
+  ],
+  "routing_mi": 0.0893,
+  "div": 0.3329,
+  "comp": 0.0003,
+  "eff": 1.4212,
+  "entropy": 0.0829
+ },
+ "e2_minigrid_gate_topk_winners": {
+  "score": [
+   -0.0302,
+   -0.0302,
+   -0.0302
+  ],
+  "routing_mi": 0.0167,
+  "div": 0.8444,
+  "comp": 0.0,
+  "eff": 1.073,
+  "entropy": 0.0168
+ },
+ "e2_minigrid_gate_topk_responsibility": {
+  "score": [
+   0.9738,
+   0.9602,
+   0.984
+  ],
+  "routing_mi": 0.0656,
+  "div": 0.0534,
+  "comp": 0.002,
+  "eff": 1.28,
+  "entropy": 0.0687
+ },
+ "e2_minigrid_single": [
+  0.993,
+  0.988,
+  0.9979
+ ],
+ "e2_minigrid_single_wide": [
+  1.0,
+  0.9998,
+  1.0003
+ ],
+ "e2_minatar_value_wta_all": {
+  "score": [
+   0.1098,
+   0.0939,
+   0.1247
+  ],
+  "routing_mi": 0.4813,
+  "div": 0.2243,
+  "comp": 0.0018,
+  "eff": 2.2333,
+  "entropy": null
+ },
+ "e2_minatar_value_wta_importance": {
+  "score": [
+   0.6052,
+   0.5495,
+   0.6406
+  ],
+  "routing_mi": 0.3823,
+  "div": 0.1804,
+  "comp": 0.0623,
+  "eff": 2.0126,
+  "entropy": null
+ },
+ "e2_minatar_value_wta_winners": {
+  "score": [
+   0.6207,
+   0.3764,
+   0.8174
+  ],
+  "routing_mi": 0.2994,
+  "div": 0.4083,
+  "comp": 0.1466,
+  "eff": 1.619,
+  "entropy": null
+ },
+ "e2_minatar_value_proportional_all": {
+  "score": [
+   0.0659,
+   0.045,
+   0.0869
+  ],
+  "routing_mi": 0.1621,
+  "div": 0.3099,
+  "comp": 0.0089,
+  "eff": 2.8732,
+  "entropy": null
+ },
+ "e2_minatar_value_proportional_importance": {
+  "score": [
+   0.7819,
+   0.6489,
+   0.9856
+  ],
+  "routing_mi": 0.1808,
+  "div": 0.1286,
+  "comp": 0.0452,
+  "eff": 2.7602,
+  "entropy": null
+ },
+ "e2_minatar_value_proportional_winners": {
+  "score": [
+   0.5287,
+   0.4118,
+   0.5927
+  ],
+  "routing_mi": 0.2095,
+  "div": 0.2645,
+  "comp": 0.0291,
+  "eff": 3.4381,
+  "entropy": null
+ },
+ "e2_minatar_value_proportional_responsibility": {
+  "score": [
+   0.8194,
+   0.642,
+   0.9403
+  ],
+  "routing_mi": 0.1686,
+  "div": 0.0589,
+  "comp": 0.0119,
+  "eff": 3.2797,
+  "entropy": null
+ },
+ "e2_minatar_value_topk_all": {
+  "score": [
+   0.1382,
+   0.1108,
+   0.1648
+  ],
+  "routing_mi": 0.2441,
+  "div": 0.1383,
+  "comp": 0.0083,
+  "eff": 2.5132,
+  "entropy": null
+ },
+ "e2_minatar_value_topk_importance": {
+  "score": [
+   0.6467,
+   0.6289,
+   0.6624
+  ],
+  "routing_mi": 0.087,
+  "div": 0.1139,
+  "comp": 0.04,
+  "eff": 1.9499,
+  "entropy": null
+ },
+ "e2_minatar_value_topk_winners": {
+  "score": [
+   0.1419,
+   0.0711,
+   0.2438
+  ],
+  "routing_mi": 0.1907,
+  "div": 0.3255,
+  "comp": 0.0092,
+  "eff": 2.385,
+  "entropy": null
+ },
+ "e2_minatar_value_topk_responsibility": {
+  "score": [
+   0.8189,
+   0.7706,
+   0.8815
+  ],
+  "routing_mi": 0.0901,
+  "div": 0.0997,
+  "comp": 0.0578,
+  "eff": 2.2149,
+  "entropy": null
+ },
+ "e2_minatar_confidence_wta_all": {
+  "score": [
+   0.0939,
+   0.0939,
+   0.0939
+  ],
+  "routing_mi": 0.0,
+  "div": 0.8889,
+  "comp": 0.0241,
+  "eff": 1.0,
+  "entropy": null
+ },
+ "e2_minatar_confidence_wta_importance": {
+  "score": [
+   0.3986,
+   0.2141,
+   0.6131
+  ],
+  "routing_mi": 0.5049,
+  "div": 0.3693,
+  "comp": 0.0324,
+  "eff": 2.2759,
+  "entropy": null
+ },
+ "e2_minatar_confidence_wta_winners": {
+  "score": [
+   0.4592,
+   0.4138,
+   0.4977
+  ],
+  "routing_mi": 0.4864,
+  "div": 0.3123,
+  "comp": 0.0359,
+  "eff": 2.2365,
+  "entropy": null
+ },
+ "e2_minatar_confidence_proportional_all": {
+  "score": [
+   0.089,
+   0.056,
+   0.1067
+  ],
+  "routing_mi": 0.0502,
+  "div": 0.2694,
+  "comp": 0.0103,
+  "eff": 3.9622,
+  "entropy": null
+ },
+ "e2_minatar_confidence_proportional_importance": {
+  "score": [
+   0.7194,
+   0.6521,
+   0.8303
+  ],
+  "routing_mi": 0.2109,
+  "div": 0.1816,
+  "comp": 0.0556,
+  "eff": 3.3206,
+  "entropy": null
+ },
+ "e2_minatar_confidence_proportional_winners": {
+  "score": [
+   0.5201,
+   0.4402,
+   0.5982
+  ],
+  "routing_mi": 0.2988,
+  "div": 0.1821,
+  "comp": 0.0364,
+  "eff": 3.5447,
+  "entropy": null
+ },
+ "e2_minatar_confidence_proportional_responsibility": {
+  "score": [
+   0.5316,
+   0.4908,
+   0.5876
+  ],
+  "routing_mi": 0.3133,
+  "div": 0.0745,
+  "comp": 0.0236,
+  "eff": 3.3462,
+  "entropy": null
+ },
+ "e2_minatar_confidence_topk_all": {
+  "score": [
+   0.0785,
+   0.0475,
+   0.0939
+  ],
+  "routing_mi": 0.0025,
+  "div": 0.412,
+  "comp": 0.0112,
+  "eff": 1.9921,
+  "entropy": null
+ },
+ "e2_minatar_confidence_topk_importance": {
+  "score": [
+   0.6701,
+   0.5799,
+   0.7494
+  ],
+  "routing_mi": 0.521,
+  "div": 0.1816,
+  "comp": 0.0518,
+  "eff": 3.695,
+  "entropy": null
+ },
+ "e2_minatar_confidence_topk_winners": {
+  "score": [
+   0.0621,
+   0.0438,
+   0.0939
+  ],
+  "routing_mi": 0.01,
+  "div": 0.619,
+  "comp": 0.0085,
+  "eff": 1.9885,
+  "entropy": null
+ },
+ "e2_minatar_confidence_topk_responsibility": {
+  "score": [
+   0.5586,
+   0.3499,
+   0.6787
+  ],
+  "routing_mi": 0.402,
+  "div": 0.1137,
+  "comp": 0.0424,
+  "eff": 3.3801,
+  "entropy": null
+ },
+ "e2_minatar_random_wta_all": {
+  "score": [
+   0.0911,
+   0.0446,
+   0.1177
+  ],
+  "routing_mi": 0.0147,
+  "div": 0.2874,
+  "comp": 0.0105,
+  "eff": 3.9462,
+  "entropy": null
+ },
+ "e2_minatar_random_wta_importance": {
+  "score": [
+   0.6839,
+   0.5728,
+   0.7414
+  ],
+  "routing_mi": 0.0164,
+  "div": 0.1744,
+  "comp": 0.0495,
+  "eff": 3.9467,
+  "entropy": null
+ },
+ "e2_minatar_random_wta_winners": {
+  "score": [
+   0.5357,
+   0.4049,
+   0.6864
+  ],
+  "routing_mi": 0.0131,
+  "div": 0.1731,
+  "comp": 0.065,
+  "eff": 3.8964,
+  "entropy": null
+ },
+ "e2_minatar_random_proportional_all": {
+  "score": [
+   0.1015,
+   0.0871,
+   0.1201
+  ],
+  "routing_mi": 0.0263,
+  "div": 0.2886,
+  "comp": 0.0099,
+  "eff": 3.9712,
+  "entropy": null
+ },
+ "e2_minatar_random_proportional_importance": {
+  "score": [
+   0.8195,
+   0.57,
+   1.2822
+  ],
+  "routing_mi": 0.0347,
+  "div": 0.2123,
+  "comp": 0.036,
+  "eff": 3.9266,
+  "entropy": null
+ },
+ "e2_minatar_random_proportional_winners": {
+  "score": [
+   0.4747,
+   0.4362,
+   0.5117
+  ],
+  "routing_mi": 0.0349,
+  "div": 0.1728,
+  "comp": 0.0357,
+  "eff": 3.9369,
+  "entropy": null
+ },
+ "e2_minatar_random_topk_all": {
+  "score": [
+   0.0745,
+   0.055,
+   0.0898
+  ],
+  "routing_mi": 0.0348,
+  "div": 0.5061,
+  "comp": 0.0232,
+  "eff": 3.9296,
+  "entropy": null
+ },
+ "e2_minatar_random_topk_importance": {
+  "score": [
+   0.8456,
+   0.777,
+   0.9457
+  ],
+  "routing_mi": 0.0173,
+  "div": 0.1571,
+  "comp": 0.0659,
+  "eff": 3.9802,
+  "entropy": null
+ },
+ "e2_minatar_random_topk_winners": {
+  "score": [
+   0.123,
+   0.0767,
+   0.1815
+  ],
+  "routing_mi": 0.0111,
+  "div": 0.1966,
+  "comp": 0.0004,
+  "eff": 3.8909,
+  "entropy": null
+ },
+ "e2_minatar_gate_proportional_all": {
+  "score": [
+   0.0939,
+   0.0939,
+   0.0939
+  ],
+  "routing_mi": 0.0,
+  "div": 0.6363,
+  "comp": 0.0056,
+  "eff": 1.0,
+  "entropy": null
+ },
+ "e2_minatar_gate_proportional_importance": {
+  "score": [
+   0.592,
+   0.4263,
+   0.683
+  ],
+  "routing_mi": 0.2333,
+  "div": 0.3011,
+  "comp": 0.008,
+  "eff": 1.7518,
+  "entropy": null
+ },
+ "e2_minatar_gate_proportional_winners": {
+  "score": [
+   0.2901,
+   0.2391,
+   0.35
+  ],
+  "routing_mi": 0.5224,
+  "div": 0.2067,
+  "comp": 0.032,
+  "eff": 2.8137,
+  "entropy": null
+ },
+ "e2_minatar_gate_proportional_responsibility": {
+  "score": [
+   0.661,
+   0.5778,
+   0.7265
+  ],
+  "routing_mi": 0.3363,
+  "div": 0.1244,
+  "comp": 0.088,
+  "eff": 2.0436,
+  "entropy": null
+ },
+ "e2_minatar_gate_topk_all": {
+  "score": [
+   0.0939,
+   0.0939,
+   0.0939
+  ],
+  "routing_mi": 0.0,
+  "div": 0.7222,
+  "comp": 0.0152,
+  "eff": 1.0,
+  "entropy": null
+ },
+ "e2_minatar_gate_topk_importance": {
+  "score": [
+   0.6056,
+   0.4975,
+   0.7132
+  ],
+  "routing_mi": 0.2088,
+  "div": 0.4083,
+  "comp": 0.0329,
+  "eff": 1.8354,
+  "entropy": null
+ },
+ "e2_minatar_gate_topk_winners": {
+  "score": [
+   0.0996,
+   0.0939,
+   0.1108
+  ],
+  "routing_mi": 0.1352,
+  "div": 0.7222,
+  "comp": 0.0112,
+  "eff": 1.2516,
+  "entropy": null
+ },
+ "e2_minatar_gate_topk_responsibility": {
+  "score": [
+   0.5905,
+   0.3629,
+   0.8508
+  ],
+  "routing_mi": 0.3945,
+  "div": 0.1001,
+  "comp": 0.0534,
+  "eff": 2.5619,
+  "entropy": null
+ },
+ "e2_minatar_single": [
+  0.669,
+  0.6037,
+  0.7922
+ ],
+ "e2_minatar_single_wide": [
+  0.7609,
+  0.6428,
+  0.8203
+ ],
+ "contrast_minigrid_winners_vs_all_score": {
+  "mean": 0.6112,
+  "lo": 0.5786,
+  "hi": 0.643,
+  "p_improve": 0.8332,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_all_routing_mi": {
+  "mean": 0.0147,
+  "lo": -0.0032,
+  "hi": 0.0329,
+  "p_improve": 0.5906,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_all_policy_divergence": {
+  "mean": -0.3001,
+  "lo": -0.3401,
+  "hi": -0.2622,
+  "p_improve": 0.237,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_all_complementarity": {
+  "mean": 0.0025,
+  "lo": -0.0001,
+  "hi": 0.005,
+  "p_improve": 0.7294,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_all_effective_agents": {
+  "mean": 0.0642,
+  "lo": -0.101,
+  "hi": 0.2203,
+  "p_improve": 0.4803,
+  "n": 55
+ },
+ "contrast_minigrid_responsibility_vs_all_score": {
+  "mean": 1.0144,
+  "lo": 1.0032,
+  "hi": 1.023,
+  "p_improve": 1.0,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_all_routing_mi": {
+  "mean": 0.0194,
+  "lo": -0.0076,
+  "hi": 0.0688,
+  "p_improve": 0.6,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_all_policy_divergence": {
+  "mean": -0.6931,
+  "lo": -0.7515,
+  "hi": -0.6348,
+  "p_improve": 0.0667,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_all_complementarity": {
+  "mean": 0.0007,
+  "lo": -0.0005,
+  "hi": 0.0015,
+  "p_improve": 0.9333,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_all_effective_agents": {
+  "mean": 0.1217,
+  "lo": -0.0264,
+  "hi": 0.3303,
+  "p_improve": 0.5067,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_winners_score": {
+  "mean": 0.5675,
+  "lo": 0.5077,
+  "hi": 0.6358,
+  "p_improve": 0.9044,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_winners_routing_mi": {
+  "mean": -0.0143,
+  "lo": -0.0548,
+  "hi": 0.0355,
+  "p_improve": 0.46,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_winners_policy_divergence": {
+  "mean": -0.5121,
+  "lo": -0.5527,
+  "hi": -0.4707,
+  "p_improve": 0.0533,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_winners_complementarity": {
+  "mean": -0.0033,
+  "lo": -0.0072,
+  "hi": 0.0005,
+  "p_improve": 0.7167,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_winners_effective_agents": {
+  "mean": -0.0755,
+  "lo": -0.2193,
+  "hi": 0.0389,
+  "p_improve": 0.4922,
+  "n": 30
+ },
+ "contrast_minigrid_importance_vs_all_score": {
+  "mean": 0.9645,
+  "lo": 0.9096,
+  "hi": 1.0143,
+  "p_improve": 0.9798,
+  "n": 55
+ },
+ "contrast_minigrid_importance_vs_all_routing_mi": {
+  "mean": 0.0111,
+  "lo": -0.006,
+  "hi": 0.0266,
+  "p_improve": 0.5803,
+  "n": 55
+ },
+ "contrast_minigrid_importance_vs_all_policy_divergence": {
+  "mean": -0.5957,
+  "lo": -0.6454,
+  "hi": -0.5323,
+  "p_improve": 0.0721,
+  "n": 55
+ },
+ "contrast_minigrid_importance_vs_all_complementarity": {
+  "mean": 0.0018,
+  "lo": 0.0004,
+  "hi": 0.0033,
+  "p_improve": 0.9124,
+  "n": 55
+ },
+ "contrast_minigrid_importance_vs_all_effective_agents": {
+  "mean": 0.3436,
+  "lo": 0.2208,
+  "hi": 0.4973,
+  "p_improve": 0.5803,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_importance_score": {
+  "mean": -0.3533,
+  "lo": -0.4065,
+  "hi": -0.2848,
+  "p_improve": 0.2717,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_importance_routing_mi": {
+  "mean": 0.0037,
+  "lo": -0.014,
+  "hi": 0.0181,
+  "p_improve": 0.5086,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_importance_policy_divergence": {
+  "mean": 0.2955,
+  "lo": 0.2622,
+  "hi": 0.327,
+  "p_improve": 0.7064,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_importance_complementarity": {
+  "mean": 0.0006,
+  "lo": -0.0005,
+  "hi": 0.0021,
+  "p_improve": 0.3154,
+  "n": 55
+ },
+ "contrast_minigrid_winners_vs_importance_effective_agents": {
+  "mean": -0.2794,
+  "lo": -0.3804,
+  "hi": -0.1784,
+  "p_improve": 0.3848,
+  "n": 55
+ },
+ "contrast_minigrid_responsibility_vs_importance_score": {
+  "mean": 0.0537,
+  "lo": -0.0007,
+  "hi": 0.1565,
+  "p_improve": 0.6311,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_importance_routing_mi": {
+  "mean": 0.0094,
+  "lo": -0.0211,
+  "hi": 0.0503,
+  "p_improve": 0.49,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_importance_policy_divergence": {
+  "mean": -0.1148,
+  "lo": -0.21,
+  "hi": -0.0525,
+  "p_improve": 0.1222,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_importance_complementarity": {
+  "mean": -0.0017,
+  "lo": -0.0041,
+  "hi": 0.0002,
+  "p_improve": 0.5667,
+  "n": 30
+ },
+ "contrast_minigrid_responsibility_vs_importance_effective_agents": {
+  "mean": -0.0959,
+  "lo": -0.1784,
+  "hi": 0.0135,
+  "p_improve": 0.4417,
+  "n": 30
+ },
+ "factor_minigrid_rule_wta_score": [
+  0.6298,
+  0.5818,
+  0.6568
+ ],
+ "factor_minigrid_rule_proportional_score": [
+  0.687,
+  0.6645,
+  0.7096
+ ],
+ "factor_minigrid_rule_topk_score": [
+  0.4393,
+  0.4123,
+  0.4552
+ ],
+ "factor_minigrid_bid_value_score": [
+  0.6269,
+  0.6232,
+  0.6308
+ ],
+ "factor_minigrid_bid_confidence_score": [
+  0.5921,
+  0.5537,
+  0.6243
+ ],
+ "factor_minigrid_bid_random_score": [
+  0.5406,
+  0.5377,
+  0.5437
+ ],
+ "factor_minigrid_bid_gate_score": [
+  0.5361,
+  0.4919,
+  0.5824
+ ],
+ "factor_minigrid_credit_all_score": [
+  -0.0217,
+  -0.0267,
+  -0.0173
+ ],
+ "factor_minigrid_credit_importance_score": [
+  0.9428,
+  0.8862,
+  0.9914
+ ],
+ "factor_minigrid_credit_winners_score": [
+  0.5895,
+  0.5514,
+  0.6217
+ ],
+ "factor_minigrid_credit_responsibility_score": [
+  0.9912,
+  0.9877,
+  0.9944
+ ],
+ "factor_minigrid_rule_wta_routing_mi": [
+  0.0943,
+  0.0763,
+  0.11
+ ],
+ "factor_minigrid_rule_proportional_routing_mi": [
+  0.0446,
+  0.0322,
+  0.0651
+ ],
+ "factor_minigrid_rule_topk_routing_mi": [
+  0.0739,
+  0.0684,
+  0.0793
+ ],
+ "factor_minigrid_bid_value_routing_mi": [
+  0.1067,
+  0.0953,
+  0.1202
+ ],
+ "factor_minigrid_bid_confidence_routing_mi": [
+  0.0723,
+  0.0632,
+  0.0791
+ ],
+ "factor_minigrid_bid_random_routing_mi": [
+  0.0245,
+  0.0222,
+  0.0269
+ ],
+ "factor_minigrid_bid_gate_routing_mi": [
+  0.0545,
+  0.0207,
+  0.0982
+ ],
+ "factor_minigrid_credit_all_routing_mi": [
+  0.0578,
+  0.0502,
+  0.0674
+ ],
+ "factor_minigrid_credit_importance_routing_mi": [
+  0.0689,
+  0.061,
+  0.0774
+ ],
+ "factor_minigrid_credit_winners_routing_mi": [
+  0.0725,
+  0.0579,
+  0.0872
+ ],
+ "factor_minigrid_credit_responsibility_routing_mi": [
+  0.0723,
+  0.0421,
+  0.1203
+ ],
+ "factor_minigrid_rule_wta_policy_divergence": [
+  0.3401,
+  0.2815,
+  0.4195
+ ],
+ "factor_minigrid_rule_proportional_policy_divergence": [
+  0.3046,
+  0.2845,
+  0.3265
+ ],
+ "factor_minigrid_rule_topk_policy_divergence": [
+  0.4365,
+  0.4185,
+  0.454
+ ],
+ "factor_minigrid_bid_value_policy_divergence": [
+  0.277,
+  0.235,
+  0.327
+ ],
+ "factor_minigrid_bid_confidence_policy_divergence": [
+  0.3889,
+  0.3361,
+  0.4453
+ ],
+ "factor_minigrid_bid_random_policy_divergence": [
+  0.3716,
+  0.3517,
+  0.3916
+ ],
+ "factor_minigrid_bid_gate_policy_divergence": [
+  0.4384,
+  0.3898,
+  0.4952
+ ],
+ "factor_minigrid_credit_all_policy_divergence": [
+  0.7228,
+  0.7003,
+  0.7445
+ ],
+ "factor_minigrid_credit_importance_policy_divergence": [
+  0.1271,
+  0.0885,
+  0.1702
+ ],
+ "factor_minigrid_credit_winners_policy_divergence": [
+  0.4227,
+  0.387,
+  0.4583
+ ],
+ "factor_minigrid_credit_responsibility_policy_divergence": [
+  0.0298,
+  0.0154,
+  0.0466
+ ],
+ "factor_minigrid_rule_wta_complementarity": [
+  0.0006,
+  0.0005,
+  0.0008
+ ],
+ "factor_minigrid_rule_proportional_complementarity": [
+  0.0031,
+  0.0007,
+  0.0055
+ ],
+ "factor_minigrid_rule_topk_complementarity": [
+  0.0009,
+  0.0005,
+  0.0013
+ ],
+ "factor_minigrid_bid_value_complementarity": [
+  0.001,
+  0.0007,
+  0.0014
+ ],
+ "factor_minigrid_bid_confidence_complementarity": [
+  0.0014,
+  0.0005,
+  0.0029
+ ],
+ "factor_minigrid_bid_random_complementarity": [
+  0.0006,
+  0.0005,
+  0.0007
+ ],
+ "factor_minigrid_bid_gate_complementarity": [
+  0.0041,
+  0.0005,
+  0.0076
+ ],
+ "factor_minigrid_credit_all_complementarity": [
+  0.0003,
+  0.0,
+  0.0009
+ ],
+ "factor_minigrid_credit_importance_complementarity": [
+  0.0021,
+  0.001,
+  0.0035
+ ],
+ "factor_minigrid_credit_winners_complementarity": [
+  0.0028,
+  0.0005,
+  0.005
+ ],
+ "factor_minigrid_credit_responsibility_complementarity": [
+  0.0012,
+  0.001,
+  0.0015
+ ],
+ "factor_minigrid_rule_wta_final_entropy": [
+  0.06,
+  0.045,
+  0.0787
+ ],
+ "factor_minigrid_rule_proportional_final_entropy": [
+  0.0829,
+  0.0672,
+  0.0986
+ ],
+ "factor_minigrid_rule_topk_final_entropy": [
+  0.0365,
+  0.0342,
+  0.0391
+ ],
+ "factor_minigrid_bid_value_final_entropy": [
+  0.0517,
+  0.0448,
+  0.0586
+ ],
+ "factor_minigrid_bid_confidence_final_entropy": [
+  0.0599,
+  0.0462,
+  0.0742
+ ],
+ "factor_minigrid_bid_random_final_entropy": [
+  0.0309,
+  0.027,
+  0.0342
+ ],
+ "factor_minigrid_bid_gate_final_entropy": [
+  0.0989,
+  0.0805,
+  0.1182
+ ],
+ "factor_minigrid_credit_all_final_entropy": [
+  0.016,
+  0.0114,
+  0.0195
+ ],
+ "factor_minigrid_credit_importance_final_entropy": [
+  0.0597,
+  0.0524,
+  0.067
+ ],
+ "factor_minigrid_credit_winners_final_entropy": [
+  0.1062,
+  0.0806,
+  0.1362
+ ],
+ "factor_minigrid_credit_responsibility_final_entropy": [
+  0.0422,
+  0.0378,
+  0.0473
+ ],
+ "factor_minigrid_rule_wta_effective_agents": [
+  2.9953,
+  2.9075,
+  3.0823
+ ],
+ "factor_minigrid_rule_proportional_effective_agents": [
+  3.133,
+  3.0765,
+  3.2034
+ ],
+ "factor_minigrid_rule_topk_effective_agents": [
+  2.8727,
+  2.7578,
+  2.9655
+ ],
+ "factor_minigrid_bid_value_effective_agents": [
+  3.3752,
+  3.1711,
+  3.5423
+ ],
+ "factor_minigrid_bid_confidence_effective_agents": [
+  3.111,
+  3.0033,
+  3.2374
+ ],
+ "factor_minigrid_bid_random_effective_agents": [
+  3.948,
+  3.9418,
+  3.9534
+ ],
+ "factor_minigrid_bid_gate_effective_agents": [
+  1.2704,
+  1.0844,
+  1.4563
+ ],
+ "factor_minigrid_credit_all_effective_agents": [
+  2.91,
+  2.7829,
+  3.0305
+ ],
+ "factor_minigrid_credit_importance_effective_agents": [
+  3.2537,
+  3.179,
+  3.3283
+ ],
+ "factor_minigrid_credit_winners_effective_agents": [
+  2.9743,
+  2.856,
+  3.0925
+ ],
+ "factor_minigrid_credit_responsibility_effective_agents": [
+  2.7541,
+  2.6807,
+  2.8583
+ ],
+ "contrast_minatar_winners_vs_all_score": {
+  "mean": 0.2569,
+  "lo": 0.2433,
+  "hi": 0.2662,
+  "p_improve": 0.8255,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_all_routing_mi": {
+  "mean": 0.1087,
+  "lo": 0.0775,
+  "hi": 0.1504,
+  "p_improve": 0.6901,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_all_policy_divergence": {
+  "mean": -0.1,
+  "lo": -0.214,
+  "hi": -0.0227,
+  "p_improve": 0.41,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_all_complementarity": {
+  "mean": 0.0255,
+  "lo": 0.0116,
+  "hi": 0.0381,
+  "p_improve": 0.6979,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_all_effective_agents": {
+  "mean": 0.2346,
+  "lo": 0.1393,
+  "hi": 0.3646,
+  "p_improve": 0.517,
+  "n": 33
+ },
+ "contrast_minatar_responsibility_vs_all_score": {
+  "mean": 0.5701,
+  "lo": 0.5489,
+  "hi": 0.6043,
+  "p_improve": 1.0,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_all_routing_mi": {
+  "mean": 0.2076,
+  "lo": 0.1663,
+  "hi": 0.2337,
+  "p_improve": 0.8519,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_all_policy_divergence": {
+  "mean": -0.3195,
+  "lo": -0.3774,
+  "hi": -0.2683,
+  "p_improve": 0.2006,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_all_complementarity": {
+  "mean": 0.0362,
+  "lo": 0.0196,
+  "hi": 0.0481,
+  "p_improve": 0.8179,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_all_effective_agents": {
+  "mean": 0.581,
+  "lo": 0.4184,
+  "hi": 0.8398,
+  "p_improve": 0.6667,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_winners_score": {
+  "mean": 0.3896,
+  "lo": 0.368,
+  "hi": 0.4095,
+  "p_improve": 0.9105,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_winners_routing_mi": {
+  "mean": 0.0564,
+  "lo": -0.0192,
+  "hi": 0.1161,
+  "p_improve": 0.6327,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_winners_policy_divergence": {
+  "mean": -0.2914,
+  "lo": -0.3069,
+  "hi": -0.2778,
+  "p_improve": 0.0648,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_winners_complementarity": {
+  "mean": 0.0251,
+  "lo": 0.012,
+  "hi": 0.0328,
+  "p_improve": 0.6759,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_winners_effective_agents": {
+  "mean": 0.2341,
+  "lo": 0.1448,
+  "hi": 0.4018,
+  "p_improve": 0.5864,
+  "n": 18
+ },
+ "contrast_minatar_importance_vs_all_score": {
+  "mean": 0.5762,
+  "lo": 0.5238,
+  "hi": 0.6477,
+  "p_improve": 1.0,
+  "n": 33
+ },
+ "contrast_minatar_importance_vs_all_routing_mi": {
+  "mean": 0.1256,
+  "lo": 0.0455,
+  "hi": 0.1711,
+  "p_improve": 0.7521,
+  "n": 33
+ },
+ "contrast_minatar_importance_vs_all_policy_divergence": {
+  "mean": -0.2068,
+  "lo": -0.3135,
+  "hi": -0.1289,
+  "p_improve": 0.2994,
+  "n": 33
+ },
+ "contrast_minatar_importance_vs_all_complementarity": {
+  "mean": 0.0319,
+  "lo": 0.0172,
+  "hi": 0.0499,
+  "p_improve": 0.8035,
+  "n": 33
+ },
+ "contrast_minatar_importance_vs_all_effective_agents": {
+  "mean": 0.2758,
+  "lo": -0.0069,
+  "hi": 0.5331,
+  "p_improve": 0.5445,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_importance_score": {
+  "mean": -0.3193,
+  "lo": -0.3815,
+  "hi": -0.2805,
+  "p_improve": 0.123,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_importance_routing_mi": {
+  "mean": -0.0169,
+  "lo": -0.0729,
+  "hi": 0.032,
+  "p_improve": 0.4555,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_importance_policy_divergence": {
+  "mean": 0.1068,
+  "lo": 0.0995,
+  "hi": 0.1146,
+  "p_improve": 0.6575,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_importance_complementarity": {
+  "mean": -0.0064,
+  "lo": -0.023,
+  "hi": 0.0095,
+  "p_improve": 0.3742,
+  "n": 33
+ },
+ "contrast_minatar_winners_vs_importance_effective_agents": {
+  "mean": -0.0412,
+  "lo": -0.1686,
+  "hi": 0.1461,
+  "p_improve": 0.4656,
+  "n": 33
+ },
+ "contrast_minatar_responsibility_vs_importance_score": {
+  "mean": -0.0059,
+  "lo": -0.0361,
+  "hi": 0.0359,
+  "p_improve": 0.4846,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_importance_routing_mi": {
+  "mean": 0.0438,
+  "lo": -0.0225,
+  "hi": 0.1563,
+  "p_improve": 0.5957,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_importance_policy_divergence": {
+  "mean": -0.124,
+  "lo": -0.1562,
+  "hi": -0.0857,
+  "p_improve": 0.1481,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_importance_complementarity": {
+  "mean": 0.0072,
+  "lo": 0.0046,
+  "hi": 0.0097,
+  "p_improve": 0.5278,
+  "n": 18
+ },
+ "contrast_minatar_responsibility_vs_importance_effective_agents": {
+  "mean": 0.2523,
+  "lo": 0.0425,
+  "hi": 0.4786,
+  "p_improve": 0.5926,
+  "n": 18
+ },
+ "factor_minatar_rule_wta_score": [
+  0.3998,
+  0.3561,
+  0.4459
+ ],
+ "factor_minatar_rule_proportional_score": [
+  0.4726,
+  0.4526,
+  0.4998
+ ],
+ "factor_minatar_rule_topk_score": [
+  0.3699,
+  0.3571,
+  0.3781
+ ],
+ "factor_minatar_bid_value_score": [
+  0.4798,
+  0.4619,
+  0.4927
+ ],
+ "factor_minatar_bid_confidence_score": [
+  0.3801,
+  0.3765,
+  0.3857
+ ],
+ "factor_minatar_bid_random_score": [
+  0.4166,
+  0.3676,
+  0.4967
+ ],
+ "factor_minatar_bid_gate_score": [
+  0.3783,
+  0.3439,
+  0.4361
+ ],
+ "factor_minatar_credit_all_score": [
+  0.0937,
+  0.0867,
+  0.0985
+ ],
+ "factor_minatar_credit_importance_score": [
+  0.6699,
+  0.6197,
+  0.7462
+ ],
+ "factor_minatar_credit_winners_score": [
+  0.3505,
+  0.3392,
+  0.3647
+ ],
+ "factor_minatar_credit_responsibility_score": [
+  0.6633,
+  0.6436,
+  0.6998
+ ],
+ "factor_minatar_rule_wta_routing_mi": [
+  0.2443,
+  0.1501,
+  0.309
+ ],
+ "factor_minatar_rule_proportional_routing_mi": [
+  0.1855,
+  0.1671,
+  0.203
+ ],
+ "factor_minatar_rule_topk_routing_mi": [
+  0.1566,
+  0.1221,
+  0.2025
+ ],
+ "factor_minatar_bid_value_routing_mi": [
+  0.2269,
+  0.1115,
+  0.3029
+ ],
+ "factor_minatar_bid_confidence_routing_mi": [
+  0.2545,
+  0.2324,
+  0.2876
+ ],
+ "factor_minatar_bid_random_routing_mi": [
+  0.0226,
+  0.022,
+  0.0235
+ ],
+ "factor_minatar_bid_gate_routing_mi": [
+  0.2288,
+  0.2046,
+  0.2608
+ ],
+ "factor_minatar_credit_all_routing_mi": [
+  0.0924,
+  0.0428,
+  0.1449
+ ],
+ "factor_minatar_credit_importance_routing_mi": [
+  0.2179,
+  0.1904,
+  0.2604
+ ],
+ "factor_minatar_credit_winners_routing_mi": [
+  0.201,
+  0.1876,
+  0.2224
+ ],
+ "factor_minatar_credit_responsibility_routing_mi": [
+  0.2841,
+  0.2331,
+  0.3604
+ ],
+ "factor_minatar_rule_wta_policy_divergence": [
+  0.3354,
+  0.3108,
+  0.368
+ ],
+ "factor_minatar_rule_proportional_policy_divergence": [
+  0.2274,
+  0.2066,
+  0.2521
+ ],
+ "factor_minatar_rule_topk_policy_divergence": [
+  0.3211,
+  0.2941,
+  0.3554
+ ],
+ "factor_minatar_bid_value_policy_divergence": [
+  0.2048,
+  0.2024,
+  0.2086
+ ],
+ "factor_minatar_bid_confidence_policy_divergence": [
+  0.3277,
+  0.2699,
+  0.3655
+ ],
+ "factor_minatar_bid_random_policy_divergence": [
+  0.2409,
+  0.173,
+  0.2825
+ ],
+ "factor_minatar_bid_gate_policy_divergence": [
+  0.4027,
+  0.3777,
+  0.4239
+ ],
+ "factor_minatar_credit_all_policy_divergence": [
+  0.4258,
+  0.3739,
+  0.5138
+ ],
+ "factor_minatar_credit_importance_policy_divergence": [
+  0.219,
+  0.2002,
+  0.2451
+ ],
+ "factor_minatar_credit_winners_policy_divergence": [
+  0.3257,
+  0.2998,
+  0.3512
+ ],
+ "factor_minatar_credit_responsibility_policy_divergence": [
+  0.0952,
+  0.0778,
+  0.1094
+ ],
+ "factor_minatar_rule_wta_complementarity": [
+  0.0476,
+  0.0285,
+  0.0604
+ ],
+ "factor_minatar_rule_proportional_complementarity": [
+  0.0291,
+  0.0227,
+  0.0334
+ ],
+ "factor_minatar_rule_topk_complementarity": [
+  0.0288,
+  0.0239,
+  0.033
+ ],
+ "factor_minatar_bid_value_complementarity": [
+  0.0383,
+  0.0279,
+  0.0475
+ ],
+ "factor_minatar_bid_confidence_complementarity": [
+  0.0302,
+  0.0238,
+  0.0346
+ ],
+ "factor_minatar_bid_random_complementarity": [
+  0.0329,
+  0.0243,
+  0.0424
+ ],
+ "factor_minatar_bid_gate_complementarity": [
+  0.0308,
+  0.0181,
+  0.0388
+ ],
+ "factor_minatar_credit_all_complementarity": [
+  0.0117,
+  0.0089,
+  0.0169
+ ],
+ "factor_minatar_credit_importance_complementarity": [
+  0.0436,
+  0.0341,
+  0.0592
+ ],
+ "factor_minatar_credit_winners_complementarity": [
+  0.0373,
+  0.0285,
+  0.047
+ ],
+ "factor_minatar_credit_responsibility_complementarity": [
+  0.0462,
+  0.0365,
+  0.0526
+ ],
+ "factor_minatar_rule_wta_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_rule_proportional_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_rule_topk_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_bid_value_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_bid_confidence_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_bid_random_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_bid_gate_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_credit_all_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_credit_importance_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_credit_winners_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_credit_responsibility_final_entropy": [
+  null,
+  null,
+  null
+ ],
+ "factor_minatar_rule_wta_effective_agents": [
+  2.5741,
+  2.3932,
+  2.7006
+ ],
+ "factor_minatar_rule_proportional_effective_agents": [
+  3.0646,
+  2.9664,
+  3.1215
+ ],
+ "factor_minatar_rule_topk_effective_agents": [
+  2.5712,
+  2.529,
+  2.5944
+ ],
+ "factor_minatar_bid_value_effective_agents": [
+  2.4799,
+  2.2724,
+  2.6523
+ ],
+ "factor_minatar_bid_confidence_effective_agents": [
+  2.7947,
+  2.6752,
+  2.9168
+ ],
+ "factor_minatar_bid_random_effective_agents": [
+  3.9361,
+  3.9116,
+  3.955
+ ],
+ "factor_minatar_bid_gate_effective_agents": [
+  1.7822,
+  1.6731,
+  1.8859
+ ],
+ "factor_minatar_credit_all_effective_agents": [
+  2.5837,
+  2.4641,
+  2.7517
+ ],
+ "factor_minatar_credit_importance_effective_agents": [
+  2.8595,
+  2.7449,
+  2.9973
+ ],
+ "factor_minatar_credit_winners_effective_agents": [
+  2.8183,
+  2.7352,
+  2.891
+ ],
+ "factor_minatar_credit_responsibility_effective_agents": [
+  2.8044,
+  2.744,
+  2.855
+ ],
+ "corr_minigrid": {
+  "policy_divergence": -0.9177,
+  "routing_mi": 0.1212,
+  "complementarity": 0.4724
+ },
+ "corr_minatar": {
+  "policy_divergence": -0.6637,
+  "routing_mi": 0.3303,
+  "complementarity": 0.7188
+ },
+ "bidood_minigrid_conf_gap": 0.0241,
+ "bidood_minigrid_conf_top_pct": 22,
+ "bidood_minigrid_val_top_pct": 19,
+ "bidood_minatar_conf_gap": 0.0752,
+ "bidood_minatar_conf_top_pct": 36,
+ "bidood_minatar_val_top_pct": 29
+}

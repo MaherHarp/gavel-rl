@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use gavel-rl, please cite it as below."
+title: "gavel-rl: auction-based control allocation for modular reinforcement learning"
+authors:
+  - family-names: Harp
+    given-names: Maher
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/MaherHarp/gavel-rl"
+keywords:
+  - reinforcement learning
+  - modular reinforcement learning
+  - mixture of experts
+  - routing
+  - credit assignment

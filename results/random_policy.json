@@ -1,0 +1,14 @@
+{
+ "minigrid": {
+  "DoorKey-5x5": 0.019882,
+  "LavaGapS5": 0.038275,
+  "Unlock": 0.02465625,
+  "SimpleCrossingS9N1": 0.029180555555555557
+ },
+ "minatar": {
+  "breakout": 0.47,
+  "freeway": 0.11,
+  "space_invaders": 2.93,
+  "asterix": 0.54
+ }
+}

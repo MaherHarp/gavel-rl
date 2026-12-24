@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gavel-rl"
+version = "0.1.0"
+description = "Auction-based control allocation for modular reinforcement learning: bidding schemes, auction rules, credit assignment and specialization metrics."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy>=1.24", "gymnasium>=0.29", "minigrid>=2.3", "minatar>=1.0.15"]
+
+authors = [{name = "Maher Harp"}]
+keywords = ["reinforcement learning", "modular RL", "mixture of experts", "routing", "auctions", "credit assignment"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/MaherHarp/gavel-rl"
+Issues = "https://github.com/MaherHarp/gavel-rl/issues"
+
+[project.optional-dependencies]
+analysis = ["pandas", "matplotlib", "scipy"]
+dev = ["pytest"]
+
+[project.scripts]
+gavel = "gavel_rl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
