@@ -194,9 +194,14 @@ python experiments/analyze.py                           # figures, tables and re
 ```
 
 Finished runs are skipped on restart, and trained models are saved before evaluation, so an interrupted
-sweep only repeats what is missing (`experiments/stop_sweep.sh` stops one cleanly). To skip training, download
-the per-run results from the [v0.1.0 release](https://github.com/MaherHarp/gavel-rl/releases/tag/v0.1.0),
-unpack them into `results/raw/` and run `analyze.py`.
+sweep only repeats what is missing (`experiments/stop_sweep.sh` stops one cleanly). To skip training, use the
+per-run results attached to the [v0.1.0 release](https://github.com/MaherHarp/gavel-rl/releases/tag/v0.1.0):
+
+```bash
+gh release download v0.1.0 --repo MaherHarp/gavel-rl     # or download the .tar.gz from the release page
+tar -xzf gavel-rl-v0.1.0-raw-results.tar.gz -C results     # creates results/raw/ (481 runs)
+python experiments/analyze.py
+```
 
 To regenerate the demo at the top of this page from an E1 checkpoint:
 
